@@ -11,7 +11,7 @@ title: |
 authors: |
   Kwan Yun\*, Serin Yoon\*, Sunjin Jung, Jung Eun Yoo, Inyup Lee, Junyong Noh <br>
   <i>\* Equal contribution</i>
-journal: "IEEE Transactions on Visualization and Computer Graphics (TVCG), 2026 (Early Access)"
+journal: "IEEE Transactions on Visualization and Computer Graphics (TVCG), Volume 32, December 2026, Pages 9889-9903"
 paper_url: "https://www.computer.org/csdl/journal/tg/5555/01/11659104/2j4PxBEKbM4"
 
 image: assets/img/publications/2026_TVCG.png

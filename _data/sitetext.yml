@@ -33,16 +33,16 @@ en: &DEFAULT_EN
     people:
 
       - name: "Sun Cho"
-        role: "B.S. Student | Undergraduate Researcher"
+        role: "M.S. Student"
         image: assets/img/team/SunCho.png
         email: 20231045@sungshin.ac.kr
+        leader: "🌜Head Student🌛"
         #homepage: https://suncho.github.io
         
       - name: "Jinseon Yang"
         role: "B.S. Student | Undergraduate Researcher"
         image: assets/img/team/JinseonYang.jpg
         email: 20231145@sungshin.ac.kr
-        leader: "🌜Head Student🌛"
         
       - name: "Nuri Kim"
         role: "B.S. Student | Undergraduate Researcher"
